@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "version": "0.4.0-beta.21",
-  "installer_url": "https://github.com/LeeDohyeong75/blogflow-updates/releases/download/v0.4.0-beta.21/BlogFlow_Pilot_Setup_0.4.0-beta21_PILOT_CANDIDATE.exe",
-  "sha256": "b40e0d641f5794d5d03a56d81cd5fc33265bc5f3d419139be1f0798d7731e4ed",
-  "size": 41019260,
-  "notes": "beta.21 로그인 후 네이버 글쓰기 자동 이동 및 서명된 안전 업데이트",
-  "signature": "e51d289c174a08b7bf1706da143130c832657243e302ec0b29ffda1b2dd55a706ad843334faaf8cccd242e07db87b22351129ae9c3d9277a883889cee8734e05"
+  "version": "0.4.0-beta.22",
+  "installer_url": "https://github.com/LeeDohyeong75/blogflow-updates/releases/download/v0.4.0-beta.22/BlogFlow_Pilot_Setup_0.4.0-beta22_PILOT_CANDIDATE.exe",
+  "sha256": "659d78909254968481557ba21170d310bae475922c14314bf6ad16c332bd12f1",
+  "size": 44731791,
+  "notes": "[중요] 글 생성 오류(AI_OTHER) 해결: OpenAI가 이전 AI 모델을 종료해서 새 모델로 자동 전환합니다.\n· 사진+메모로 글쓰기: 가게 사진(최대 5장)과 짧은 메모만 적으면 우리 가게 홍보 글을 써 드려요. 사진 속 전화번호도 넣어 드려요.\n· 화면이 더 깔끔해졌어요: 글 쓰는 칸은 크게, 설정 메뉴는 ⚙ 설정 안으로 정리했어요.\n· 새 색상 디자인을 적용했어요.\n· 네이버 글쓰기 화면 자동 입력을 더 안정적으로 고쳤어요.\n· 💬 불편·요청 보내기 버튼이 생겼어요. 불편한 점이나 원하는 기능을 바로 알려 주세요.\n기존 글과 설정은 그대로 유지됩니다.",
+  "signature": "6d53582901cbaec88f0889d714a29d35e4e3fe411be51d615effd3993ef24c19f1c71eb985a3108ecfaabe32102cd6d14e616365a1a6c35560f733540bf4b60b"
 }
